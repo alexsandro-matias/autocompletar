@@ -155,3 +155,56 @@ git status
 git commit -m "salvando a sessão do usuário"
 git push
 git status
+(Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned) ; (& "c:\Users\almei\OneDrive - x4zt8\notebook-gamer\estagio_estacio\pdf2word\.venv\Scripts\Activate.ps1")
+git status
+& c:/Users/almei/Downloads/github-repositorios/curso-em-video-python/.venv/Scripts/python.exe c:/Users/almei/Downloads/github-repositorios/curso-em-video-python/mundo04/aulas/aula04.py
+(Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned) ; (& c:\Users\almei\Downloads\github-repositorios\curso-em-video-python\.venv\Scripts\Activate.ps1)
+& c:\Users\almei\Downloads\github-repositorios\curso-em-video-python\.venv\Scripts\python.exe c:/Users/almei/Downloads/github-repositorios/curso-em-video-python/mundo04/aulas/aula04.py
+(Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned) ; (& c:\Users\almei\Downloads\github-repositorios\curso-em-video-python\.venv\Scripts\Activate.ps1)
+git status
+git add .
+git commit -m "aula 05 - conta bancária"
+git push
+git statust
+git status
+pip install rich
+pip freeze > requeriments.txt
+(Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned) ; (& "c:\Users\almei\OneDrive\Área de Trabalho\santo antonio\.venv\Scripts\Activate.ps1")
+& "c:\Users\almei\OneDrive\Área de Trabalho\santo antonio\.venv\Scripts\python.exe" "c:/Users/almei/OneDrive/Área de Trabalho/santo antonio/substituir_tema_lema.py"
+(Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned) ; (& "c:\Users\almei\OneDrive\Área de Trabalho\santo antonio\.venv\Scripts\Activate.ps1")
+git pull
+ls
+mkdir teste_flutter
+cd .\teste_flutter\
+flutter upgrade
+dart --disable-analytic
+flutter pub get
+flutter devices
+flutter run
+flutter emulators --create --name pixel_api
+emulators
+flutter emulators
+flutter emulators --launch pixel_api
+flutter devices
+flutter emulators --create --name pixel_api
+flutter emulators
+flutter emulators --launch pixel_api
+flutter devices
+flutter emulators
+flutter emulators --launch Pixel_6a
+git add .
+git commit -m "primeiro envio de arquivos bagunçados"
+git push
+code .
+(Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned) ; (& c:\Users\almei\Downloads\github-repositorios\tradutor-documentos\.venv\Scripts\Activate.ps1)
+python -i 
+ipython
+Ipython
+git status
+git add .
+git commit -m "mapas mentais em python"
+git status
+git push
+git clone git@github.com:alexsandro-matias/autocompletar.git
+git pull
+git pull 
